@@ -7,4 +7,5 @@ The state of a dynamic system can be represented in a general form as:
 $$
 \frac{\mathbf{d} \mathbf{h}}{\mathbf{d} t} = f_\theta \left( \mathbf{h} \left( t \right), t \right)
 $$
+
 where, the time derivative of the system $\frac{\mathbf{d} \mathbf{h}}{\mathbf{d} t}$ is parameterized by a neural network model $f_\theta$.
